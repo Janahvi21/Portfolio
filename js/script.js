@@ -13,7 +13,6 @@
     email: 'janahviloke7265@gmail.com',
     // Paste your Formspree endpoint URL here once created (e.g. "https://formspree.io/f/xxxxxxx")
     formspreeEndpoint: '',
-    resumePath: 'assets/resume.pdf',
   };
 
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -190,36 +189,6 @@
         if (active) updateIndicator(active);
       });
     }
-  }
-
-  /* ------------------------------------------------------------------------
-     Resume Availability Check (Honest Handling — Never Downloads Fake File)
-     ------------------------------------------------------------------------ */
-  function initResumeLinks() {
-    const resumeLinks = document.querySelectorAll('.js-resume-link');
-    resumeLinks.forEach((link) => {
-      link.addEventListener('click', async (event) => {
-        if (window.location.protocol === 'file:') {
-          return;
-        }
-        event.preventDefault();
-        try {
-          const res = await fetch(CONFIG.resumePath, { method: 'HEAD' });
-          if (res.ok) {
-            const a = document.createElement('a');
-            a.href = CONFIG.resumePath;
-            a.download = 'Janahvi_Vishnu_Loke_Resume.pdf';
-            document.body.appendChild(a);
-            a.click();
-            a.remove();
-          } else {
-            showToast('Resume PDF has not been uploaded yet. Place your PDF at assets/resume.pdf.', 5000);
-          }
-        } catch {
-          showToast('Resume PDF is not available yet. Place your PDF at assets/resume.pdf.', 5000);
-        }
-      });
-    });
   }
 
   /* ------------------------------------------------------------------------
@@ -601,7 +570,6 @@
     initIcons();
     initTheme();
     initNavigation();
-    initResumeLinks();
     initCopyEmail();
     initContactForm();
     initCardInteractions();
