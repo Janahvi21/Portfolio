@@ -7,7 +7,7 @@ A modern, responsive personal developer portfolio built with **HTML5**, **CSS3**
 - **GitHub Profile:** https://github.com/Janahvi21
 - **LinkedIn:** https://www.linkedin.com/in/janahvi-vishnu-loke-137016267?utm_source=share_via&utm_content=profile&utm_medium=member_android
 - **Repository URL:** https://github.com/Janahvi21/Portfolio
-- **Live Vercel URL:** *(Add your deployed Vercel URL after deployment)*
+- **Live Portfolio:** [portfolio-21-two.vercel.app](https://portfolio-21-two.vercel.app)
 
 ## Features
 
@@ -22,7 +22,7 @@ A modern, responsive personal developer portfolio built with **HTML5**, **CSS3**
   4. **Llama-Based AI Bot (Offline Chatbot)** — Local Flask + LangChain Ollama Chatbot ([GitHub](https://github.com/Janahvi21/offline-chatbot))
   5. **VeriSearchAI** — Autonomous Research & Fact-Verification Platform ([GitHub](https://github.com/Janahvi21/VeriSearchAI) | [Live Demo](https://veri-search-ai.vercel.app))
 - Experience & Achievements (national-level hackathons & NEOFUTURE 2026 volunteering) paired with hexagonal Certification cards
-- Contact section with copy-email, clickable `mailto:` and `tel:` links, resume download check, and honest validated contact form (never displays fake success messages)
+- Contact section with copy-email, clickable `mailto:` and `tel:` links, one-click resume download, and honest validated contact form (never displays fake success messages)
 - Accessibility & motion care: semantic HTML5, skip link, keyboard focus states, and `prefers-reduced-motion` support
 
 ## Technology Stack
@@ -47,7 +47,7 @@ a-portfolio/
 │   └── projects/
 ├── assets/
 │   ├── favicon.ico
-│   └── resume.pdf        <-- Add your final resume PDF here
+│   └── resume.pdf
 ├── docs/
 │   ├── deployment_guide.md
 │   └── test_report.md
@@ -57,7 +57,7 @@ a-portfolio/
 
 ## Setup Before Publishing
 
-1. **Add your Resume PDF:** Place your actual resume PDF at `assets/resume.pdf`. Until it is added, clicking Download Resume shows an honest notice instead of downloading a broken or fake file.
+1. **Resume Download:** The resume is included at `assets/resume.pdf`; the Resume buttons download it directly.
 2. **Optional Contact Form Backend (Formspree):** Create a free form at [Formspree](https://formspree.io/), copy the endpoint URL, and paste it into `CONFIG.formspreeEndpoint` in [js/script.js](js/script.js). Until configured, submitting the form validates inputs and provides direct `Open Email App` and `Copy Message` actions instead of a fake success message.
 
 ## Local Development
