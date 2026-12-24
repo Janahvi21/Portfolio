@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Janahvi Vishnu Loke — Computer Engineering student passionate about full-stack software development, Generative AI, and cloud technologies." />
+  <meta name="keywords" content="Janahvi Vishnu Loke, Computer Engineering, Software Developer, AI, Full-Stack Developer, University of Mumbai, Portfolio" />
+  <meta name="author" content="Janahvi Vishnu Loke" />
+  <meta name="theme-color" content="#070913" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:title" content="Janahvi Vishnu Loke — Developer Portfolio" />
+  <meta property="og:description" content="Building Digital Experiences. Exploring Intelligent Technologies. Computer Engineering Student | Software Development | AI & Cloud." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/profile.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Janahvi Vishnu Loke — Developer Portfolio" />
+  <meta name="twitter:description" content="Computer Engineering student building practical software solutions, AI-powered applications, and cloud-backed platforms." />
+
+  <title>Janahvi Vishnu Loke | Software Developer &amp; AI Portfolio</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%238b5cf6'/%3E%3Cstop offset='100%25' stop-color='%235b21b6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='32' cy='32' r='30' fill='url(%23g)' stroke='%23c4b5fd' stroke-width='2'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23fff'%3EJ%3C/text%3E%3C/svg%3E" />
+
+  <!-- Preconnect Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Accessible Skip Link -->
+  <a href="#home" class="skip-link">Skip to main content</a>
+
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Ambient Background Layers -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-orb orb-3"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="nav-brand" aria-label="Janahvi Vishnu Loke Home">
+        <span class="brand-badge">J</span>
+        <span class="brand-text">Janahvi</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <span class="nav-indicator" id="navIndicator" aria-hidden="true"></span>
+        <a href="#home" class="nav-link active" data-section="home">Home</a>
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+        <a href="#certifications" class="nav-link" data-section="certifications">Certifications</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="assets/resume.pdf" class="btn-nav-resume js-resume-link" download="Janahvi_Vishnu_Loke_Resume.pdf">
+          <i data-lucide="download"></i>
+          <span>Resume</span>
+        </a>
+
+        <button type="button" class="icon-btn theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme" title="Toggle theme">
+          <i data-lucide="moon" class="theme-icon-moon"></i>
+          <i data-lucide="sun" class="theme-icon-sun"></i>
+        </button>
+
+        <button type="button" class="icon-btn hamburger" id="hamburgerBtn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Slide-down Menu -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <nav class="mobile-nav" aria-label="Mobile Navigation">
+        <a href="#home" class="mobile-nav-link active" data-section="home">Home</a>
+        <a href="#about" class="mobile-nav-link" data-section="about">About</a>
+        <a href="#skills" class="mobile-nav-link" data-section="skills">Skills</a>
+        <a href="#projects" class="mobile-nav-link" data-section="projects">Projects</a>
+        <a href="#experience" class="mobile-nav-link" data-section="experience">Experience</a>
+        <a href="#certifications" class="mobile-nav-link" data-section="certifications">Certifications</a>
+        <a href="#contact" class="mobile-nav-link" data-section="contact">Contact</a>
+        <a href="assets/resume.pdf" class="btn btn-primary mobile-resume-btn js-resume-link" download="Janahvi_Vishnu_Loke_Resume.pdf">
+          <i data-lucide="file-down"></i>
+          <span>Download Resume</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 01. HERO SECTION -->
+    <section id="home" class="section hero-section" aria-label="Introduction">
+      <canvas id="heroParticles" class="hero-particles" aria-hidden="true"></canvas>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge hero-anim">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Internships &amp; Collaborations</span>
+          </div>
+
+          <h1 class="hero-name hero-anim">
+            JANAHVI<br />
+            <span class="text-gradient">VISHNU LOKE</span>
+          </h1>
+
+          <p class="hero-headline hero-anim">
+            Building Digital Experiences. Exploring Intelligent Technologies.
+          </p>
+
+          <p class="hero-subtitle hero-anim">
+            Computer Engineering Student <span class="sep" aria-hidden="true">|</span> Software Development <span class="sep" aria-hidden="true">|</span> AI &amp; Cloud
+          </p>
+
+          <p class="hero-intro hero-anim">
+            Passionate about building practical software solutions, AI-powered applications and technology-driven platforms that solve real-world problems.
+          </p>
+
+          <div class="hero-cta hero-anim">
+            <a href="#projects" class="btn btn-primary magnetic-btn">
+              <span>Explore My Work</span>
+              <i data-lucide="arrow-up-right"></i>
+            </a>
+            <a href="assets/resume.pdf" class="btn btn-secondary magnetic-btn js-resume-link" download="Janahvi_Vishnu_Loke_Resume.pdf">
+              <i data-lucide="download"></i>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <div class="hero-socials hero-anim" aria-label="Social profiles">
+            <a href="https://github.com/Janahvi21" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub profile" title="GitHub">
+              <i data-lucide="github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/janahvi-vishnu-loke-137016267?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn profile" title="LinkedIn">
+              <i data-lucide="linkedin"></i>
+            </a>
+            <a href="mailto:janahviloke7265@gmail.com" class="social-icon" aria-label="Email Janahvi Vishnu Loke" title="Email">
+              <i data-lucide="mail"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual hero-anim">
+          <div class="portrait-stage">
+            <div class="portrait-glow" aria-hidden="true"></div>
+            <div class="portrait-orbit orbit-outer" aria-hidden="true"></div>
+            <div class="portrait-orbit orbit-inner" aria-hidden="true"></div>
+            <span class="spark-dot dot-1" aria-hidden="true"></span>
+            <span class="spark-dot dot-2" aria-hidden="true"></span>
+            <span class="spark-dot dot-3" aria-hidden="true"></span>
+            <div class="portrait-ring">
+              <div class="portrait-frame">
+                <img
+                  src="images/profile.jpg"
+                  alt="Portrait photograph of Janahvi Vishnu Loke"
+                  class="portrait-img"
+                  width="360"
+                  height="360"
+                  fetchpriority="high"
+                  decoding="async"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span>Scroll Indicator</span>
+        <i data-lucide="chevron-down"></i>
+      </a>
+    </section>
+
+    <!-- 02. ABOUT & EDUCATION -->
+    <section id="about" class="section about-section" aria-labelledby="aboutHeading">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text reveal-up">
+            <span class="section-eyebrow">About Me</span>
+            <h2 id="aboutHeading" class="section-title align-left">A Little About Me</h2>
+            <p class="about-lead">
+              Motivated Computer Engineering student pursuing a B.E., with a foundation in full-stack development, AI-powered applications, databases and cloud technologies.
+            </p>
+            <p class="about-body">
+              Experienced in building practical web platforms and participating in national-level hackathons. Interested in software development, Generative AI and technology-driven solutions with real-world and social impact.
+            </p>
+            <div class="about-meta">
+              <span class="meta-chip"><i data-lucide="map-pin"></i>Mumbai, Maharashtra</span>
+              <span class="meta-chip"><i data-lucide="graduation-cap"></i>University of Mumbai</span>
+              <span class="meta-chip"><i data-lucide="sparkles"></i>AI &amp; Full-Stack</span>
+            </div>
+          </div>
+
+          <div class="education-timeline reveal-up">
+            <div class="timeline-track" aria-hidden="true"></div>
+
+            <article class="glass-card edu-card">
+              <span class="timeline-node" aria-hidden="true"></span>
+              <div class="edu-icon">
+                <i data-lucide="graduation-cap"></i>
+              </div>
+              <div class="edu-body">
+                <h3>B.E. Computer Engineering</h3>
+                <p class="edu-institution">University of Mumbai</p>
+                <div class="edu-meta">
+                  <span class="edu-pill">2024–2028</span>
+                  <span class="edu-pill pill-accent">Pursuing</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="glass-card edu-card">
+              <span class="timeline-node" aria-hidden="true"></span>
+              <div class="edu-icon">
+                <i data-lucide="book-open"></i>
+              </div>
+              <div class="edu-body">
+                <h3>Diploma in Computer Engineering</h3>
+                <p class="edu-institution">2021–2024</p>
+                <div class="edu-meta">
+                  <span class="edu-pill pill-accent">CGPA: 7.9/10</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. TECHNICAL SKILLS -->
+    <section id="skills" class="section skills-section" aria-labelledby="skillsHeading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow">Capabilities</span>
+          <h2 id="skillsHeading" class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">
+            Languages, frameworks, databases, and tools I work with to design and build full-stack and AI-driven applications.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- 1. Programming Languages -->
+          <article class="glass-card skill-card reveal-up">
+            <div class="skill-card-header">
+              <span class="skill-icon"><i data-lucide="code-2"></i></span>
+              <h3>Programming Languages</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">C++</span>
+              <span class="skill-tag">PHP</span>
+            </div>
+          </article>
+
+          <!-- 2. Frontend -->
+          <article class="glass-card skill-card reveal-up">
+            <div class="skill-card-header">
+              <span class="skill-icon"><i data-lucide="layout"></i></span>
+              <h3>Frontend</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">HTML5</span>
+              <span class="skill-tag">CSS3</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">React.js</span>
+              <span class="skill-tag">Responsive Design</span>
+            </div>
+          </article>
+
+          <!-- 3. Backend & APIs -->
+          <article class="glass-card skill-card reveal-up">
+            <div class="skill-card-header">
+              <span class="skill-icon"><i data-lucide="server"></i></span>
+              <h3>Backend &amp; APIs</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Node.js</span>
+              <span class="skill-tag">Express.js</span>
+              <span class="skill-tag">Flask</span>
+              <span class="skill-tag">FastAPI</span>
+              <span class="skill-tag">REST APIs</span>
+              <span class="skill-tag">JSON</span>
+              <span class="skill-tag">API Integration</span>
+            </div>
+          </article>
+
+          <!-- 4. Databases -->
+          <article class="glass-card skill-card reveal-up">
+            <div class="skill-card-header">
+              <span class="skill-icon"><i data-lucide="database"></i></span>
+              <h3>Databases</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">SQL</span>
+              <span class="skill-tag">MySQL</span>
+              <span class="skill-tag">Oracle</span>
+              <span class="skill-tag">PostgreSQL</span>
+              <span class="skill-tag">SQLite</span>
+              <span class="skill-tag">MongoDB</span>
+            </div>
+          </article>
+
+          <!-- 5. Cloud & AI -->
+          <article class="glass-card skill-card reveal-up">
+            <div class="skill-card-header">
+              <span class="skill-icon"><i data-lucide="cloud"></i></span>
+              <h3>Cloud &amp; AI</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Firebase</span>
+              <span class="skill-tag">Supabase</span>
+              <span class="skill-tag">Google Gemini API</span>
+              <span class="skill-tag">Generative AI</span>
+              <span class="skill-tag">Streamlit</span>
+              <span class="skill-tag">PyTorch</span>
+              <span class="skill-tag">Hugging Face</span>
+            </div>
+          </article>
+
+          <!-- 6. Tools & Core Concepts -->
+          <article class="glass-card skill-card reveal-up">
+            <div class="skill-card-header">
+              <span class="skill-icon"><i data-lucide="wrench"></i></span>
+              <h3>Tools &amp; Core Concepts</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Git</span>
+              <span class="skill-tag">GitHub</span>
+              <span class="skill-tag">VS Code</span>
+              <span class="skill-tag">OOP</span>
+              <span class="skill-tag">CRUD</span>
+              <span class="skill-tag">Authentication</span>
+              <span class="skill-tag">JWT</span>
+              <span class="skill-tag">Socket.IO</span>
+              <span class="skill-tag">Team Collaboration</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. FEATURED PROJECTS -->
+    <section id="projects" class="section projects-section" aria-labelledby="projectsHeading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow">Selected Work</span>
+          <h2 id="projectsHeading" class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">
+            Real-world platforms spanning full-stack web engineering, AI-assisted decision systems, local LLM tooling, and fact verification.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- PROJECT 01 — SUREN -->
+          <article class="glass-card project-card tilt-card reveal-up">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="project-top">
+              <div>
+                <span class="project-index">PROJECT 01</span>
+                <h3 class="project-title">SUREN &mdash; Smart Urban Resource Exchange Network</h3>
+              </div>
+              <span class="project-icon icon-violet" aria-hidden="true">
+                <i data-lucide="repeat-2"></i>
+              </span>
+            </div>
+
+            <p class="project-desc">
+              Developed a full-stack resource-sharing platform connecting providers and seekers for food, books, clothing, furniture, electronics and reusable resources.
+            </p>
+
+            <ul class="project-features">
+              <li>Authentication, resource management &amp; request approvals</li>
+              <li>QR verification, notifications &amp; analytics dashboards</li>
+              <li>Maps &amp; location-based discovery with intelligent matching</li>
+            </ul>
+
+            <div class="project-tags">
+              <span>React</span>
+              <span>TypeScript</span>
+              <span>Supabase</span>
+              <span>PostgreSQL</span>
+              <span>Leaflet</span>
+              <span>QR Verification</span>
+            </div>
+
+            <div class="project-actions">
+              <a href="https://github.com/Janahvi21/SUREN" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-ghost">
+                <i data-lucide="github"></i>
+                <span>GitHub</span>
+              </a>
+              <a href="https://suren-jet.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-primary">
+                <i data-lucide="external-link"></i>
+                <span>Live Demo</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- PROJECT 02 — KISAN SAATHI -->
+          <article class="glass-card project-card tilt-card reveal-up">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="project-top">
+              <div>
+                <span class="project-index">PROJECT 02</span>
+                <h3 class="project-title">Kisan Saathi &mdash; AI Farmer Support PWA</h3>
+              </div>
+              <span class="project-icon icon-emerald" aria-hidden="true">
+                <i data-lucide="sprout"></i>
+              </span>
+            </div>
+
+            <p class="project-desc">
+              Designed a responsive Progressive Web Application concept to improve farmers' access to agricultural information and personalized farming insights.
+            </p>
+
+            <ul class="project-features">
+              <li>AI-assisted crop disease &amp; farming best-practice insights</li>
+              <li>Weather, mandi prices &amp; government scheme discovery</li>
+              <li>Accessible farmer-focused platform with multilingual focus</li>
+            </ul>
+
+            <div class="project-tags">
+              <span>Next.js</span>
+              <span>TypeScript</span>
+              <span>Firebase</span>
+              <span>Genkit</span>
+              <span>Tailwind CSS</span>
+            </div>
+
+            <div class="project-actions">
+              <a href="https://github.com/Janahvi21/kisan-saathi" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-ghost btn-card-full">
+                <i data-lucide="github"></i>
+                <span>View on GitHub</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- PROJECT 03 — AI STUDY ASSISTANT -->
+          <article class="glass-card project-card tilt-card reveal-up">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="project-top">
+              <div>
+                <span class="project-index">PROJECT 03</span>
+                <h3 class="project-title">AI Study Assistant</h3>
+              </div>
+              <span class="project-icon icon-blue" aria-hidden="true">
+                <i data-lucide="brain-circuit"></i>
+              </span>
+            </div>
+
+            <p class="project-desc">
+              Developed an AI-powered study assistant for concept explanations, topic summaries, structured notes and dynamic quiz generation.
+            </p>
+
+            <ul class="project-features">
+              <li>Interactive explanations tailored for student study workflows</li>
+              <li>Automated topic summaries &amp; structured revision notes</li>
+              <li>Dynamic quiz generation powered by Google Gemini API</li>
+            </ul>
+
+            <div class="project-tags">
+              <span>Python</span>
+              <span>Streamlit</span>
+              <span>Google Gemini API</span>
+            </div>
+
+            <div class="project-actions">
+              <a href="https://github.com/Janahvi21/ai-study-assistant-gemini" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-ghost btn-card-full">
+                <i data-lucide="github"></i>
+                <span>View on GitHub</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- PROJECT 04 — LLAMA-BASED OFFLINE AI BOT -->
+          <article class="glass-card project-card tilt-card reveal-up">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="project-top">
+              <div>
+                <span class="project-index">PROJECT 04</span>
+                <h3 class="project-title">Llama-Based AI Bot (Offline Chatbot)</h3>
+              </div>
+              <span class="project-icon icon-indigo" aria-hidden="true">
+                <i data-lucide="message-square-code"></i>
+              </span>
+            </div>
+
+            <p class="project-desc">
+              Built a web-based local chatbot enabling users to interact with Llama 3.2 models offline through a Flask backend and LangChain Ollama integration.
+            </p>
+
+            <ul class="project-features">
+              <li>Local LLM inference with Llama 3.2 via LangChain Ollama</li>
+              <li>Flask application routing &amp; Jinja HTML template UI</li>
+              <li>Clean separation between templates and static assets</li>
+            </ul>
+
+            <div class="project-tags">
+              <span>Python</span>
+              <span>Flask</span>
+              <span>LangChain Ollama</span>
+              <span>Llama 3.2</span>
+              <span>HTML / CSS / JS</span>
+            </div>
+
+            <div class="project-actions">
+              <a href="https://github.com/Janahvi21/offline-chatbot" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-ghost btn-card-full">
+                <i data-lucide="github"></i>
+                <span>View on GitHub</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- PROJECT 05 — VERISEARCHAI (FEATURED WIDE CARD) -->
+          <article class="glass-card project-card project-card-featured tilt-card reveal-up">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="featured-layout">
+              <div class="featured-main">
+                <div class="project-top">
+                  <div>
+                    <span class="project-index">PROJECT 05 &bull; FEATURED AI PLATFORM</span>
+                    <h3 class="project-title">VeriSearchAI &mdash; Autonomous Research &amp; Fact-Verification Platform</h3>
+                  </div>
+                  <span class="project-icon icon-violet" aria-hidden="true">
+                    <i data-lucide="shield-check"></i>
+                  </span>
+                </div>
+
+                <p class="project-desc">
+                  Autonomous multi-agent platform designed to reduce LLM hallucinations by retrieving live web evidence via Tavily AI, auditing source credibility, decomposing claims atomically with Google Gemini, and verifying facts with transparent contradiction detection.
+                </p>
+
+                <div class="project-tags">
+                  <span>FastAPI</span>
+                  <span>Python</span>
+                  <span>React 19</span>
+                  <span>Vite</span>
+                  <span>Tailwind CSS</span>
+                  <span>Google Gemini</span>
+                  <span>Tavily AI</span>
+                  <span>Firebase Firestore</span>
+                </div>
+
+                <div class="project-actions">
+                  <a href="https://github.com/Janahvi21/VeriSearchAI" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-ghost">
+                    <i data-lucide="github"></i>
+                    <span>GitHub</span>
+                  </a>
+                  <a href="https://veri-search-ai.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-primary">
+                    <i data-lucide="external-link"></i>
+                    <span>Live Demo</span>
+                  </a>
+                </div>
+              </div>
+
+              <div class="featured-details">
+                <h4 class="featured-details-title">Verified Architecture Highlights</h4>
+                <ul class="project-features featured-features">
+                  <li>Live web evidence retrieval via Tavily AI with source authority &amp; freshness scoring</li>
+                  <li>Atomic claim decomposition &amp; strict verification (Supported, Partially Supported, Contradicted, Unverified)</li>
+                  <li>Weighted 6-factor confidence scoring model (0&ndash;100%) with contradiction auditing</li>
+                  <li>Secure httpOnly cookie session authentication, Firestore history &amp; Markdown/PDF report export</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. EXPERIENCE & CERTIFICATIONS -->
+    <section id="experience" class="section experience-section" aria-labelledby="experienceHeading">
+      <div class="container">
+        <div class="exp-cert-grid">
+          <!-- Left Column: Experience & Achievements -->
+          <div class="exp-column reveal-up">
+            <span class="section-eyebrow">Track Record</span>
+            <h2 id="experienceHeading" class="section-title align-left">Experience &amp; Achievements</h2>
+
+            <div class="exp-timeline">
+              <div class="exp-track" aria-hidden="true"></div>
+
+              <article class="glass-card exp-card">
+                <span class="timeline-node" aria-hidden="true"></span>
+                <div class="exp-card-head">
+                  <span class="exp-icon"><i data-lucide="trophy"></i></span>
+                  <div>
+                    <h3>Hackathons &amp; Competitions</h3>
+                    <p class="exp-meta-sub">National-Level Participation &amp; Round 2 Selection</p>
+                  </div>
+                </div>
+                <ul class="exp-list">
+                  <li><strong>Smart India Hackathon 2026</strong> &mdash; National Level</li>
+                  <li><strong>Pixel Hack 2.0</strong> &mdash; National Level Hackathon 2026</li>
+                  <li><strong>WCC Launchpad 3.0</strong> &mdash; National Level Hackathon 2026</li>
+                  <li><strong>Hack Overflow 10.0</strong> &mdash; National Level Hackathon 2026</li>
+                  <li><strong>Tech-Mania 2K26</strong> &mdash; Certificate of Participation</li>
+                  <li><strong>JARVIS 2.0 Build-A-Thon 2025</strong> &mdash; Selected for Round 2, 36-Hour Hybrid Hackathon</li>
+                </ul>
+              </article>
+
+              <article class="glass-card exp-card">
+                <span class="timeline-node" aria-hidden="true"></span>
+                <div class="exp-card-head">
+                  <span class="exp-icon"><i data-lucide="users"></i></span>
+                  <div>
+                    <h3>Technical Event Volunteer</h3>
+                    <p class="exp-meta-sub">Shree L. R. Tiwari College of Engineering, Mumbai &bull; April 2026</p>
+                  </div>
+                </div>
+                <div class="exp-badges">
+                  <span class="edu-pill pill-accent">NEOFUTURE Hackathon</span>
+                  <span class="edu-pill">10&ndash;11 April 2026</span>
+                  <span class="edu-pill">60 Hours</span>
+                </div>
+                <ul class="exp-list">
+                  <li>Contributed 60 hours to technical event operations at NEOFUTURE Hackathon.</li>
+                  <li>Supported event coordination and participant experience.</li>
+                  <li>Assisted with the timely execution of hackathon activities.</li>
+                  <li>Developed teamwork, communication and event management experience.</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+
+          <!-- Right Column: Certifications -->
+          <div id="certifications" class="cert-column reveal-up">
+            <span class="section-eyebrow">Credentials</span>
+            <h2 class="section-title align-left">Certifications</h2>
+
+            <div class="cert-stack">
+              <article class="glass-card cert-card">
+                <div class="cert-hex hex-amber" aria-hidden="true">
+                  <i data-lucide="layers"></i>
+                </div>
+                <div class="cert-body">
+                  <h3>Modern Full-Stack Developer</h3>
+                  <p class="cert-issuer">edQuest / Surfboard India</p>
+                  <div class="cert-meta">
+                    <span class="edu-pill">30 Hours Program</span>
+                    <span class="edu-pill">September 2026</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="glass-card cert-card">
+                <div class="cert-hex hex-violet" aria-hidden="true">
+                  <i data-lucide="cpu"></i>
+                </div>
+                <div class="cert-body">
+                  <h3>Applied AI Engineer</h3>
+                  <p class="cert-issuer">edQuest / Surfboard India</p>
+                  <div class="cert-meta">
+                    <span class="edu-pill">30 Hours Program</span>
+                    <span class="edu-pill">September 2026</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="glass-card cert-card">
+                <div class="cert-hex hex-cyan" aria-hidden="true">
+                  <i data-lucide="award"></i>
+                </div>
+                <div class="cert-body">
+                  <h3>AI Engineer Certificate</h3>
+                  <p class="cert-issuer">edQuest / Surfboard India</p>
+                  <div class="cert-meta">
+                    <span class="edu-pill pill-accent">Score: 88%</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. CONTACT SECTION -->
+    <section id="contact" class="section contact-section" aria-labelledby="contactHeading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow">Get In Touch</span>
+          <h2 id="contactHeading" class="section-title">Let's Build Something Together.</h2>
+          <p class="section-subtitle">
+            Have an interesting opportunity, project idea or collaboration in mind? I'd love to connect.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: Contact Details -->
+          <div class="glass-card contact-info reveal-up">
+            <div class="contact-row">
+              <span class="contact-row-icon"><i data-lucide="map-pin"></i></span>
+              <div>
+                <span class="contact-label">Location</span>
+                <p class="contact-value">Mumbai, Maharashtra, India</p>
+              </div>
+            </div>
+
+            <div class="email-box">
+              <a href="mailto:janahviloke7265@gmail.com" class="email-link" aria-label="Send email to janahviloke7265@gmail.com">
+                <i data-lucide="mail"></i>
+                <span id="emailAddress">janahviloke7265@gmail.com</span>
+              </a>
+              <button type="button" class="copy-btn" id="copyEmailBtn" aria-label="Copy email address" title="Copy email">
+                <i data-lucide="copy" id="copyIcon"></i>
+                <span class="sr-only">Copy email</span>
+              </button>
+            </div>
+
+            <div class="contact-social-buttons">
+              <a href="https://www.linkedin.com/in/janahvi-vishnu-loke-137016267?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="btn-social btn-linkedin">
+                <i data-lucide="linkedin"></i>
+                <span>LinkedIn</span>
+              </a>
+              <a href="https://github.com/Janahvi21" target="_blank" rel="noopener noreferrer" class="btn-social btn-github">
+                <i data-lucide="github"></i>
+                <span>GitHub</span>
+              </a>
+            </div>
+
+            <a href="tel:+919404170795" class="phone-box">
+              <i data-lucide="phone"></i>
+              <span>+91 9404170795</span>
+            </a>
+
+            <a href="assets/resume.pdf" class="btn btn-secondary contact-resume-btn js-resume-link" download="Janahvi_Vishnu_Loke_Resume.pdf">
+              <i data-lucide="file-down"></i>
+              <span>Download Resume (PDF)</span>
+            </a>
+          </div>
+
+          <!-- Right: Contact Form -->
+          <div class="glass-card contact-form-card reveal-up">
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="form-group">
+                <label for="contactName">Name</label>
+                <input type="text" id="contactName" name="name" placeholder="Your full name" autocomplete="name" required />
+                <span class="field-error" id="nameError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactEmail">Email</label>
+                <input type="email" id="contactEmail" name="email" placeholder="you@example.com" autocomplete="email" required />
+                <span class="field-error" id="emailError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactMessage">Message</label>
+                <textarea id="contactMessage" name="message" rows="4" placeholder="Tell me about the opportunity, project, or collaboration..." required></textarea>
+                <span class="field-error" id="messageError" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-submit magnetic-btn" id="submitBtn">
+                <span>Send Message</span>
+                <i data-lucide="send"></i>
+              </button>
+
+              <div class="form-status" id="formStatus" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; 2026 Janahvi Vishnu Loke. All Rights Reserved.</p>
+      <p class="footer-meta">
+        Built with HTML, CSS, JavaScript and GSAP. <span class="sep" aria-hidden="true">&bull;</span> Deployed on Vercel.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">
+    <i data-lucide="arrow-up"></i>
+  </button>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Scripts (Pinned CDN versions) -->
+  <script src="https://unpkg.com/lucide@0.475.0/dist/umd/lucide.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
